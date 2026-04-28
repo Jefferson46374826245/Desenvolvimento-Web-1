@@ -1,0 +1,44 @@
+<header>
+    <h1>Área de Administração</h1>
+</header>
+
+<nav>
+    <a href="Pagina publica.html">Página Inicial</a> |
+    <a href="objetos.html">Objetos</a> 
+</nav>
+
+<main>
+    <h2>Formulário de Objeto</h2>
+    <form>
+        <label>Nome do Objeto:</label><br>
+        <input type="text"><br>
+        <label>Descrição:</label><br>
+        <textarea></textarea><br>
+        <button type="submit">Salvar</button>
+    </form>
+
+    <hr>
+
+    <h2>Lista de Objetos</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Exemplo 1</td>
+                <td>
+                    <button>Editar</button>
+                    <button>Apagar</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</main>
+
+<footer>
+    <p>Autor: Jefferson Fernandes <a href="sobre.html">Sobre o Autor</a></p>
+</footer>
